@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+data/pdd_experiment.duckdb
+data/*.csv
+data/simulation_summary.json
+data/truth/
+reports/*.csv
+reports/*.json
+reports/*.log
+reports/figures/
+reports/sql/
+reports/*.png
+*.log
