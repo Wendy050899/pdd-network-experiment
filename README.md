@@ -24,7 +24,7 @@
 **简历二维码**：[assets/github-repo-qr.png](assets/github-repo-qr.png)（SVG：[assets/github-repo-qr.svg](assets/github-repo-qr.svg)）  
 **简历项目卡片**：[assets/resume-project-card.png](assets/resume-project-card.png)
 
-> 注意：当前仓库为私有；如果要把二维码印在简历上供 HR 扫码，请先将仓库改为 Public，否则匿名访问会返回 404。
+> 本仓库已设为 **Public**，二维码可直接用于简历；如果以后改回 Private，匿名扫码会返回 404。
 
 ## 1. 快速开始
 
