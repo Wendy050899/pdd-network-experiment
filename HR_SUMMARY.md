@@ -250,6 +250,17 @@ python -m pytest -q
 - [VALIDATION.md](VALIDATION.md)
 - [DATA_DICTIONARY.md](DATA_DICTIONARY.md)
 
-## 12. 数据真实性声明
+## 12. 简历链接与二维码
+
+- **项目链接**：https://github.com/Wendy050899/pdd-network-experiment
+- **二维码 PNG**：[assets/github-repo-qr.png](assets/github-repo-qr.png)
+- **二维码 SVG**：[assets/github-repo-qr.svg](assets/github-repo-qr.svg)
+- **简历项目卡片**：[assets/resume-project-card.png](assets/resume-project-card.png)
+
+![项目二维码](assets/github-repo-qr.png)
+
+> 重要：当前仓库为**私有**。在简历上使用二维码前，需要先把 GitHub 仓库可见性改为 **Public**；否则 HR 匿名扫码会看到 404。二维码内容已经验证为上述项目链接。
+
+## 13. 数据真实性声明
 
 本项目是**个人作品**，使用可控模拟数据复现实验方法，**没有使用拼多多未公开的用户级数据，也不代表拼多多真实业务效果**。项目中的 32,000 用户、400 社区、232,911 事件和 16,802 订单均由固定随机种子生成；真实业务落地需要用自己的社交图、基线、补贴成本和历史实验重新校准。

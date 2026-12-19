@@ -20,6 +20,12 @@
 
 > 完整 HR / 面试官版：[HR_SUMMARY.md](HR_SUMMARY.md)（包含背景、方案、个人贡献、结果量化、难点取舍、2 分钟面试版和简历条目版）
 
+**项目链接**：https://github.com/Wendy050899/pdd-network-experiment  
+**简历二维码**：[assets/github-repo-qr.png](assets/github-repo-qr.png)（SVG：[assets/github-repo-qr.svg](assets/github-repo-qr.svg)）  
+**简历项目卡片**：[assets/resume-project-card.png](assets/resume-project-card.png)
+
+> 注意：当前仓库为私有；如果要把二维码印在简历上供 HR 扫码，请先将仓库改为 Public，否则匿名访问会返回 404。
+
 ## 1. 快速开始
 
 环境：Python 3.10+；本项目实际验证环境为 Python 3.12.2 / Windows。
@@ -123,6 +129,7 @@ pdd-network-experiment/
 │  └─ quality.py
 ├─ scripts/                    # 可独立运行的入口
 ├─ reports/                    # 结果、SQL 输出、图表、日志
+├─ assets/                     # 项目链接二维码、简历项目卡片
 ├─ tests/                      # pytest
 ├─ run_all.py                  # 不依赖 make 的一键入口
 ├─ Makefile
