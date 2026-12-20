@@ -46,6 +46,7 @@ def main() -> int:
             ("build DuckDB", [sys.executable, "scripts/build_db.py"]),
             ("run SQL", [sys.executable, "scripts/run_sql.py"]),
             ("run analysis", [sys.executable, "scripts/run_all.py"]),
+            ("build dashboard", [sys.executable, "scripts/build_dashboard.py"]),
             ("run tests", [sys.executable, "-m", "pytest", "-q"]),
             ("run demo", [sys.executable, "scripts/run_demo.py"]),
         ]

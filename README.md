@@ -26,6 +26,8 @@
 
 > 本仓库已设为 **Public**，二维码可直接用于简历；如果以后改回 Private，匿名扫码会返回 404。
 
+**可视化大屏**：[在线大屏](https://Wendy050899.github.io/pdd-network-experiment/) · [本地 HTML](docs/index.html) · [1920×1080 预览图](docs/dashboard.png)
+
 ## 1. 快速开始
 
 环境：Python 3.10+；本项目实际验证环境为 Python 3.12.2 / Windows。
@@ -34,7 +36,7 @@
 cd pdd-network-experiment
 python -m pip install -r requirements.txt
 
-# 一键：生成数据 -> DuckDB -> SQL -> 分析 -> 测试 -> demo
+# 一键：生成数据 -> DuckDB -> SQL -> 分析 -> 大屏 -> 测试 -> demo
 python run_all.py
 
 # 复用已有 data/*.csv，跳过约 40-75 秒的数据生成
@@ -45,6 +47,7 @@ python scripts/generate_data.py
 python scripts/build_db.py
 python scripts/run_sql.py
 python scripts/run_all.py
+python scripts/build_dashboard.py
 python -m pytest -q
 python scripts/run_demo.py
 ```
@@ -59,8 +62,9 @@ make sql       # 运行全部 SQL，输出到 reports/sql/
 make analyze   # 运行 7 个分析模块
 make test      # pytest
 make alerts    # 单独运行报警引擎
+make dashboard # 生成 docs/index.html 可视化大屏
 make demo      # 打印 3 分钟演示
-make all       # data -> sql -> analyze -> test -> demo
+make all       # data -> sql -> analyze -> dashboard -> test -> demo
 make check-env # 检查 Python 与依赖
 make oneclick  # 调用根目录 run_all.py
 ```
@@ -130,6 +134,7 @@ pdd-network-experiment/
 ├─ scripts/                    # 可独立运行的入口
 ├─ reports/                    # 结果、SQL 输出、图表、日志
 ├─ assets/                     # 项目链接二维码、简历项目卡片
+├─ docs/                       # 可视化大屏 index.html 与 1920×1080 预览图
 ├─ tests/                      # pytest
 ├─ run_all.py                  # 不依赖 make 的一键入口
 ├─ Makefile
@@ -189,6 +194,7 @@ pdd-network-experiment/
 | 数据字典 | [DATA_DICTIONARY.md](DATA_DICTIONARY.md) | 表、字段、指标口径 |
 | 演示 | [DEMO.md](DEMO.md) | 3 分钟路径 |
 | HR / 面试官版 | [HR_SUMMARY.md](HR_SUMMARY.md) | 七要素介绍、30 秒/2 分钟/简历条目 |
+| 可视化大屏 | [docs/index.html](docs/index.html) | 8 个 KPI、7 张图、决策与质量面板 |
 | 真实数据可行性 | [REAL_DATA_SOURCES.md](REAL_DATA_SOURCES.md) | 公开 PDD 用户级数据不可得；官方 API/财报/公开代理数据集路径 |
 
 ## 5. 核心结论（来自实际运行）

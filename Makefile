@@ -7,7 +7,7 @@ SHELL := cmd.exe
 .SHELLFLAGS := /c
 endif
 
-.PHONY: data sql analyze network experiment attribution thresholds repurchase alerts quality test demo all clean-outputs check-env oneclick
+.PHONY: data sql analyze network experiment attribution thresholds repurchase alerts quality dashboard test demo all clean-outputs check-env oneclick
 
 data:
 	$(PYTHON) scripts/generate_data.py
@@ -40,13 +40,16 @@ alerts:
 quality:
 	$(PYTHON) scripts/run_quality.py
 
+dashboard:
+	$(PYTHON) scripts/build_dashboard.py
+
 test:
 	$(PYTHON) -m pytest -q
 
 demo:
 	$(PYTHON) scripts/run_demo.py
 
-all: data sql analyze test demo
+all: data sql analyze dashboard test demo
 
 oneclick:
 	$(PYTHON) run_all.py

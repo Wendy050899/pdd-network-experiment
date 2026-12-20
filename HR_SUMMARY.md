@@ -3,6 +3,7 @@
 > **项目名**：pdd-network-experiment  
 > **项目类型**：个人数据分析 / 实验科学项目（可控模拟数据）  
 > **关键词**：AB 实验、网络干扰、SUTVA、因果推断、聚类随机、增量 ROI、SQL、Python、可复现
+> **在线大屏**：https://Wendy050899.github.io/pdd-network-experiment/
 
 ## 0. 30 秒电梯版
 
