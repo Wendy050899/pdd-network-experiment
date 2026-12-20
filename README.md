@@ -20,9 +20,12 @@
 
 > 完整 HR / 面试官版：[HR_SUMMARY.md](HR_SUMMARY.md)（包含背景、方案、个人贡献、结果量化、难点取舍、2 分钟面试版和简历条目版）
 
-**项目链接**：https://github.com/Wendy050899/pdd-network-experiment  
-**简历二维码**：[assets/github-repo-qr.png](assets/github-repo-qr.png)（SVG：[assets/github-repo-qr.svg](assets/github-repo-qr.svg)）  
-**简历项目卡片**：[assets/resume-project-card.png](assets/resume-project-card.png)
+**源码仓库**：https://github.com/Wendy050899/pdd-network-experiment  
+**在线动态大屏**：https://wendy050899.github.io/pdd-network-experiment/  
+**简历二维码（推荐，扫码看大屏）**：[assets/dashboard-qr.png](assets/dashboard-qr.png)（SVG：[assets/dashboard-qr.svg](assets/dashboard-qr.svg)）  
+**源码二维码**：[assets/github-repo-qr.png](assets/github-repo-qr.png)（SVG：[assets/github-repo-qr.svg](assets/github-repo-qr.svg)）  
+**简历项目卡片（大屏版）**：[assets/resume-project-card-dashboard.png](assets/resume-project-card-dashboard.png)  
+**简历项目卡片（源码版）**：[assets/resume-project-card.png](assets/resume-project-card.png)
 
 > 本仓库已设为 **Public**，二维码可直接用于简历；如果以后改回 Private，匿名扫码会返回 404。
 

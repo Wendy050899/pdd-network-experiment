@@ -253,14 +253,17 @@ python -m pytest -q
 
 ## 12. 简历链接与二维码
 
-- **项目链接**：https://github.com/Wendy050899/pdd-network-experiment
-- **二维码 PNG**：[assets/github-repo-qr.png](assets/github-repo-qr.png)
-- **二维码 SVG**：[assets/github-repo-qr.svg](assets/github-repo-qr.svg)
-- **简历项目卡片**：[assets/resume-project-card.png](assets/resume-project-card.png)
+- **源码仓库**：https://github.com/Wendy050899/pdd-network-experiment
+- **在线动态大屏**：https://wendy050899.github.io/pdd-network-experiment/
+- **简历二维码（推荐，扫码看大屏）**：[assets/dashboard-qr.png](assets/dashboard-qr.png)
+- **大屏二维码 SVG**：[assets/dashboard-qr.svg](assets/dashboard-qr.svg)
+- **源码二维码 PNG**：[assets/github-repo-qr.png](assets/github-repo-qr.png)
+- **简历项目卡片（大屏版）**：[assets/resume-project-card-dashboard.png](assets/resume-project-card-dashboard.png)
+- **简历项目卡片（源码版）**：[assets/resume-project-card.png](assets/resume-project-card.png)
 
-![项目二维码](assets/github-repo-qr.png)
+![在线大屏二维码](assets/dashboard-qr.png)
 
-> 本仓库已设为 **Public**，二维码可直接用于简历。如果以后改回 Private，匿名扫码会看到 404。二维码内容已经验证为上述项目链接。
+> 本仓库已设为 **Public**，二维码可直接用于简历。如果以后改回 Private，匿名扫码会看到 404。两个二维码均已验证：大屏码指向在线大屏，源码码指向 GitHub 仓库。
 
 ## 13. 数据真实性声明
 
