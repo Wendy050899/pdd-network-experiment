@@ -26,7 +26,9 @@
 
 > 本仓库已设为 **Public**，二维码可直接用于简历；如果以后改回 Private，匿名扫码会返回 404。
 
-**可视化大屏**：[在线大屏](https://Wendy050899.github.io/pdd-network-experiment/) · [本地 HTML](docs/index.html) · [1920×1080 预览图](docs/dashboard.png)
+**可视化大屏**：[在线动态大屏](https://Wendy050899.github.io/pdd-network-experiment/) · [本地 HTML](docs/index.html) · [1920×1080 预览图](docs/dashboard.png)
+
+> 大屏使用本地 ECharts 5.5.1（Apache-2.0），不依赖 CDN；包含 KPI 计数动画、图表入场动画、悬停 tooltip、图例切换、时钟和响应式布局。
 
 ## 1. 快速开始
 
@@ -194,7 +196,7 @@ pdd-network-experiment/
 | 数据字典 | [DATA_DICTIONARY.md](DATA_DICTIONARY.md) | 表、字段、指标口径 |
 | 演示 | [DEMO.md](DEMO.md) | 3 分钟路径 |
 | HR / 面试官版 | [HR_SUMMARY.md](HR_SUMMARY.md) | 七要素介绍、30 秒/2 分钟/简历条目 |
-| 可视化大屏 | [docs/index.html](docs/index.html) | 8 个 KPI、7 张图、决策与质量面板 |
+| 可视化大屏 | [docs/index.html](docs/index.html) | 动态 ECharts：8 个 KPI、7 张图、决策与质量面板 |
 | 真实数据可行性 | [REAL_DATA_SOURCES.md](REAL_DATA_SOURCES.md) | 公开 PDD 用户级数据不可得；官方 API/财报/公开代理数据集路径 |
 
 ## 5. 核心结论（来自实际运行）
